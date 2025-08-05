@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Web App</title>
+    <script src="https://use.fontawesome.com/7488f3a572.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/@blaze/css@x.x.x/dist/blaze/blaze.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="adminMessage"></div>
+    <div class="container">
+        <div class="sidebar">
+            <div class="header">
+                <div class="list-item">
+                    <a href="#" onclick="showPage('home')">
+                        <img src="assets/logo.png" alt="" class="icon" width="20" height="20">
+                        <span class="description-header">
+                            Umbrella Corporation
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="illustration">
+                <img id="illustration-img" src="assets/illustrasi.png" alt=""width="212" height="117">
+            </div>
+
+            <div class="main">
+                <div class="list-item">
+                    <a href="#" onclick="showPage('home')">
+                        <img src="assets/home-icon.png" alt="" class="icon" width="20" height="20" >
+                        <span class="description">Home</span>
+                    </a>
+                </div>
+                <div class="list-item">
+                    <a href="#" onclick="showPage('products')">
+                        <img src="assets/product-icon.png" alt="" class="icon" width="20" height="20" >
+                        <span class="description">Products</span>
+                    </a>
+                </div>
+                <div class="list-item">
+                    <a href="#" onclick="showPage('about')">
+                        <img src="assets/about-icon.png" alt="" class="icon" width="20" height="20" >
+                        <span class="description">About Us</span>
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="main-content">
+            <div id="menu-button">
+                <input type="checkbox" id="menu-checkbox">
+                <label for="menu-checkbox" id="menu-label">
+                    <div id="hamburger"></div>
+                </label>
+            </div> 
+            <!-- Halaman Home -->
+            <div id="home" class="page active-page">
+                <section class="section1">
+                    <div class="section1-overlay">
+                        
+                    </div>
+                    <div class="section1-content">
+                        <div>
+                            <h1>UMBRELLA CORPORATION</h1>
+                            <p>Menjembatani kehidupan melalui inovasi farmasi terdepan, kami berkomitmen memberikan solusi kesehatan yang dapat diandalkan untuk meningkatkan kualitas hidup Anda</p>
+                            <a href="#" onclick="showPage('products')">
+                                <button class="section1-btn">Explore</button>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                <section style="align-items: center;text-align: center;justify-content: center;height: 400px; color: white;">
+                    <div class="row" id="counter">
+                        <div class="col-md-4">
+                          <div class="milestone-counter">
+                            <i class="fa fa-heart" aria-hidden="true"></i><br>
+                            <span class="stat-count highlight" data-start="0">
+                                <blaze-counter class="u-super u-text--mono" auto-start start-value="9" end-value="4286" duration="5" id="counter">
+
+                                </span>
+                            <div class="milestone-details">Happy Customers</div>
+                          </div>
+                        </div>
+                        <div class="col-md-4">
+                          <div class="milestone-counter">
+                            <i class="fa fa-stethoscope" aria-hidden="true"></i><br>
+                            <span class="stat-count highlight" data-start="0">
+                                <blaze-counter class="u-super u-text--mono" auto-start start-value="0" end-value="820" duration="5" id="counter">
+
+                            </span>
+                            <div class="milestone-details">Doctor</div>
+                          </div>
+                        </div>
+                        <div class="col-md-4">
+                          <div class="milestone-counter">
+                            <i class="fa fa-medkit" aria-hidden="true"></i><br>
+                            <span class="stat-count highlight" data-start="0">
+                                <blaze-counter class="u-super u-text--mono" auto-start start-value="9" end-value="1232" duration="5" id="counter">
+
+                            </span>
+                            <div class="milestone-details">Medicine</div>
+                          </div>
+                        </div>
+                      </div>
+                </section>
+                <h1 style="align-items: center;justify-content: center;text-align: center;color: black;text-decoration: underline;">FEEDBACK</h1>
+                <section style="margin-bottom: 200px;margin-top:100px ;justify-content: center; align-items: center; text-align: center;">
+                    <figure class="snip1533">
+                        <figcaption>
+                          <blockquote>
+                            <p>Produk inovatif dan berkualitas tinggi, kesehatan saya telah meningkat!</p>
+                          </blockquote>
+                          <h3>Wisteria Ravenclaw</h3>
+                          <h4>Google Inc.</h4>
+                        </figcaption>
+                      </figure>
+                      <figure class="snip1533">
+                        <figcaption>
+                          <blockquote>
+                            <p>Pelayanan pelanggan sangat responsif, pengalaman berbelanja menyenangkan.</p>
+                          </blockquote>
+                          <h3>Ursula Gurnmeister</h3>
+                          <h4>Facebook</h4>
+                        </figcaption>
+                      </figure>
+                      <figure class="snip1533">
+                        <figcaption>
+                          <blockquote>
+                            <p>Komitmen keberlanjutan luar biasa, produk ramah lingkungan dan bermanfaat!</p>
+                          </blockquote>
+                          <h3>Ingredia Nutrisha</h3>
+                          <h4>Twitter</h4>
+                        </figcaption>
+                      </figure>
+                </section>
+                <footer class="footer">
+                    
+                    <ul class="social-icon">
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-facebook"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-twitter"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-linkedin"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-instagram"></ion-icon>
+                        </a></li>
+                    </ul>
+                    <ul class="menu">
+                      <li class="menu__item"><a class="menu__link" href="#">Home</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">About</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">Services</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">Team</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">Contact</a></li>
+                
+                    </ul>
+                    <p>Jl Margonda Raya 22-E,Kemiri Muka
+
+                        Beji, Depok,
+                        
+                        021 77202968</p>
+                    <p>&copy;2021 Umbrella Corporation | All Rights Reserved</p>
+                  </footer>
+            </div>
+
+            <!-- Halaman Products -->
+            <div id="products" class="page">
+                <section style="display: flex; margin-top: 5%; margin-bottom: 5%; justify-content: center;">
+                    <h1 style="text-align: center;text-decoration: underline; font-size: 48px;">Products</h1>
+                </section>
+                
+                <section id="produk1">
+                    <button id="prev-button"></button>
+                    <div class="product-card">
+                        <h2> PARACETAMOL </h2>
+                        <img src="assets/paracetamol.jpeg" alt="">
+                        <p> Parasetamol adalah obat yang umum digunakan untuk meredakan demam dan nyeri ringan hingga sedang, seperti sakit kepala atau sakit gigi.</p>
+                    </div>
+                    
+                    <div class="product-card">
+                        <h2> IBUPROFEN </h2>
+                        <img src="assets/ibuprofen.jpg" alt="">
+                        <p> Ibuprofen adalah obat antiinflamasi nonsteroid (NSAID) yang digunakan untuk meredakan nyeri, peradangan, dan demam.</p>
+                    </div>
+
+                    <div class="product-card">
+                        <h2> ASPIRIN </h2>
+                        <img src="assets/aspirin.jpg" alt="">
+                        <p> Aspirin adalah NSAID yang juga memiliki efek antikoagulan. Ini sering digunakan untuk meringankan nyeri dan mengurangi risiko penggumpalan darah.</p>
+                    </div>
+
+                    <div class="product-card">
+                        <h2> LORATADIN </h2>
+                        <img src="assets/loratadine.jpg" alt="">
+                        <p> Loratadin adalah antihistamin yang digunakan untuk mengatasi alergi, seperti pilek, bersin-bersin, dan gatal-gatal pada mata dan hidung.</p>
+                    </div>
+                    <button id="next-button"></button>
+                </section>
+                <section style="display: flex; margin-top: 7%; margin-bottom: 5%; justify-content: center;">
+                    <h1 style="text-align: center;text-decoration: underline; font-size: 48px;">Services</h1>
+                </section>
+                <section id="produk2">
+                    <div class="card" id="services1">
+                        <h2>Konsultasi Kesehatan</h2> 
+                    </div>
+                    <div class="card" id="services2">
+                        <h2>Pemeriksaan kesehatan</h2>
+                    </div>
+                    <div class="card" id="services3">
+                        <h2>Layanan Apotek</h2>
+                    </div>
+                    
+                </section>
+                <section id="button-services">
+                    <a href="#contact" onclick="showPage('about')">
+                    <button class="button" id="button1">
+                        <span class="button-content" onclick="">Konsultasi Sekarang</span>
+                    </button></a>
+                    <a href="#contact" onclick="showPage('about')">
+                    <button class="button" id="button2">
+                        <span class="button-content">Cek Sekarang</span>
+                    </button></a>
+                    <a href="#contact" onclick="showPage('about')">
+                    <button class="button" id="button3">
+                        <span class="button-content">Beli Sekarang</span>
+                    </button></a>
+                </section>
+                <footer class="footer">
+                    
+                    <ul class="social-icon">
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-facebook"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-twitter"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-linkedin"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-instagram"></ion-icon>
+                        </a></li>
+                    </ul>
+                    <ul class="menu">
+                      <li class="menu__item"><a class="menu__link" href="#" onclick="showPage('home')">Home</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#" onclick="showPage('about')">About</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#" onclick="showPage('products')">Services</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#contact" onclick="showPage('about')">Contact</a></li>
+                
+                    </ul>
+                    <p>Jl Margonda Raya 22-E,Kemiri Muka
+
+                        Beji, Depok,
+                        
+                        021 77202968</p>
+                    <p>&copy;2021 Umbrella Corporation | All Rights Reserved</p>
+                  </footer>
+            </div>
+
+            <!-- Halaman About Us -->
+            <div id="about" class="page">
+                <section class="visi-misi">
+                    <h1 class="about-tittle">VISI MISI</h1>
+                    <div class="grid-container">
+                        <div class="grid-item">
+                          <div class="circle-icon mission">
+                            <img src="https://cdn-icons-png.flaticon.com/512/4221/4221419.png" alt="Mission Icon" width="64">
+                          </div>
+                          <h3>Mission</h3>
+                          <p>Menyediakan solusi kesehatan inovatif dan terjangkau melalui penelitian dan pengembangan obat yang berkualitas tinggi, serta memberikan pelayanan yang unggul kepada masyarakat</p>
+                        </div>
+                        <div class="grid-item">
+                          <div class="circle-icon vision">
+                           <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Vision Icon" width="64">
+                          </div>
+                          <h3>Vision</h3>
+                          <p>Menjadi pemimpin dalam inovasi farmasi untuk meningkatkan kualitas hidup global</p>
+                        </div>
+                        <div class="grid-item">
+                          <div class="circle-icon values">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Values Icon" width="64">
+                          </div>
+                          <h3>Values</h3>
+                          <p>Berkomitmen untuk memberikan dampak positif jangka panjang, baik terhadap kesehatan masyarakat maupun lingkungan</p>
+                        </div>
+                      </div>
+                </section>
+                <section class="sejarah">
+                    <h1 class="about-tittle">Sejarah</h1>
+                    <div class="div">
+                        <ul class="ul">
+                            <li class="li">
+                            <div class="div-dalam">
+                                <time>1970-1980</time>
+                                <p>Pada tahun 1970, Perusahaan Farmasi ini didirikan dengan fokus awal pada pengembangan obat-obatan generik untuk memenuhi kebutuhan pasar yang tumbuh pesat. Dalam dekade pertama, perusahaan fokus pada penetrasi pasar lokal dan membangun fondasi untuk penelitian dan pengembangan.
+                                </p>
+                            </div>
+                            </li>
+                            <li class="li">
+                            <div class="div-dalam">
+                                <time>1980-1990</time>
+                                <p>Pada tahun 1980-an, perusahaan memasuki era inovasi yang signifikan dengan fokus pada penemuan molekul baru dan pengembangan obat khusus. Investasi dalam penelitian dan pengembangan meningkat, membawa perusahaan ke panggung internasional. Ekspansi global dimulai dengan pembukaan cabang dan kemitraan strategis.
+                                </p>
+                            </div>
+                            </li>
+                            <li class="li">
+                            <div class="div-dalam">
+                                <time>1990-2000</time>
+                                <p>Pada tahun 1990-an, industri farmasi dihadapkan pada berbagai tantangan, termasuk regulasi yang ketat dan persaingan global. Perusahaan mengatasi ini dengan diversifikasi portofolio produk dan investasi dalam teknologi baru. Pada periode ini, perusahaan mulai mengembangkan vaksin dan terapi gen.
+                            </div>
+                            </li>
+                            <li class="li">
+                            <div class="div-dalam">
+                                <time>2000-2010</time>
+                                <p>Pada awal abad ke-21, perusahaan semakin terlibat dalam proyek global melalui kemitraan riset dan pengembangan dengan lembaga-lembaga ilmiah dan perusahaan lain. Fokus pada kesehatan global dan penanganan penyakit menular menjadi prioritas utama. Perusahaan juga mulai memperluas produksi ke berbagai wilayah dunia.
+                            </p>
+                            </div>
+                            </li>
+                            <li class="li">
+                            <div class="div-dalam">
+                                <time>2010-2020</time>
+                                <p>Dalam dekade ini, perusahaan menempatkan fokus lebih besar pada terapi gen dan terapi sel, membawa inovasi signifikan dalam pengobatan berbasis presisi. Digitalisasi juga menjadi bagian integral dari operasional perusahaan, baik dalam penelitian obat baru maupun dalam pelayanan kesehatan.
+                                </p>
+                            </div>
+                            </li>
+                            <li class="li">
+                            <div class="div-dalam">
+                                <time>2020-2023</time>
+                                <p>Periode terakhir mencakup respons perusahaan terhadap pandemi global, di mana perusahaan farmasi berperan kunci dalam pengembangan vaksin dan terapi COVID-19. Selain itu, perusahaan terus bertransformasi melalui adopsi teknologi terbaru, meningkatkan akses ke obat-obatan inovatif, dan memperkuat komitmen terhadap keberlanjutan dan tanggung jawab sosial perusahaan.
+                            </p>
+                            </div>
+                            </li>
+                        </ul>    
+                    </div>
+                </section>
+                <section class="contact" id="contact">
+                    <form action="submit.php" method="post" onsubmit="return showConfirmation();">
+                    <h1 class="about-tittle">CONTACT US</h1> 
+                    <div class="container">
+                        <div class="row input-container">
+                                <div class="col-xs-12">
+                                    <div class="styled-input wide">
+                                        <input type="text" name="name" required />
+                                        <label class="label">Name</label> 
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-sm-12">
+                                    <div class="styled-input">
+                                        <input type="text" name="email" required />
+                                        <label class="label">Email</label> 
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-sm-12">
+                                    <div class="styled-input" style="float:right;">
+                                        <input type="text" name="nohp" required />
+                                        <label class="label">Phone Number</label> 
+                                    </div>
+                                </div>
+                                <div class="col-xs-12">
+                                    <div class="styled-input wide">
+                                        <textarea name="message" required></textarea>
+                                        <label class="label" >Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-xs-12">
+                                    <button type="submit" class="btn-lrg submit-btn">Send Message</button>
+                                </div>
+                                
+                        </div>
+                    </div>
+                </form>
+                                    
+                </section>
+                <footer class="footer">
+                    <ul class="social-icon">
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-facebook"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-twitter"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-linkedin"></ion-icon>
+                        </a></li>
+                      <li class="social-icon__item"><a class="social-icon__link" href="#">
+                          <ion-icon name="logo-instagram"></ion-icon>
+                        </a></li>
+                    </ul>
+                    <ul class="menu">
+                      <li class="menu__item"><a class="menu__link" href="#">Home</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">About</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">Services</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">Team</a></li>
+                      <li class="menu__item"><a class="menu__link" href="#">Contact</a></li>
+                
+                    </ul>
+                    <p>Jl Margonda Raya 22-E,Kemiri Muka
+
+                        Beji, Depok,
+                        
+                        021 77202968</p>
+                    <p>&copy;2021 Umbrella Corporation | All Rights Reserved</p>
+                  </footer>
+            </div>
+        </div>     
+                
+    </div>
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script type="module" src="https://unpkg.com/@blaze/atoms@x.x.x/dist/blaze-atoms/blaze-atoms.esm.js"></script>
+<script nomodule="" src="https://unpkg.com/@blaze/atoms@x.x.x/dist/blaze-atoms/blaze-atoms.js"></script>
+</body>
+</html>
